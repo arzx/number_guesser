@@ -1,0 +1,11 @@
+[package]
+name = "number_guess"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+colored = "3.0.0"
+figlet-rs = "0.1.5"
+rand = "0.9.2"
+serde = { version = "1.0.221", features = ["derive"] }
+serde_json = "1.0.144"
